@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Siyanda Dhlamini | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav>
+      <h1 class="logo">Siyanda Dhlamini</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="hero">
+    <img src="images/profile.jpg" alt="Siyanda Dhlamini" class="profile-pic">
+    <h2>Welcome to My Portfolio</h2>
+    <p>Hi, I’m Siyanda Dhlamini — an aspiring developer passionate about creating impactful digital solutions.</p>
+    <a href="#contact" class="btn">Hire Me</a>
+  </section>
+
+  <!-- About Me -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a dedicated and motivated individual with a strong interest in web development and technology. 
+      My career goal is to become a full-stack developer and contribute to projects that make a difference. 
+      I enjoy learning new skills, solving problems, and collaborating with teams.
+    </p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <img src="images/project1.jpg" alt="Project 1 Screenshot">
+      <h3>Project 1</h3>
+      <p>A web application built using HTML, CSS, and JavaScript.</p>
+      <a href="https://github.com/yourusername/project1" target="_blank">View Project</a>
+    </div>
+    <div class="project-card">
+      <img src="images/project2.jpg" alt="Project 2 Screenshot">
+      <h3>Project 2</h3>
+      <p>An interactive dashboard showcasing data visualization.</p>
+      <a href="https://github.com/yourusername/project2" target="_blank">View Project</a>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill">
+        <h3>HTML</h3>
+        <div class="bar"><div class="level" style="width:90%"></div></div>
+      </div>
+      <div class="skill">
+        <h3>CSS</h3>
+        <div class="bar"><div class="level" style="width:80%"></div></div>
+      </div>
+      <div class="skill">
+        <h3>JavaScript</h3>
+        <div class="bar"><div class="level" style="width:70%"></div></div>
+      </div>
+      <div class="skill">
+        <h3>Problem-Solving</h3>
+        <div class="bar"><div class="level" style="width:85%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume -->
+  <section id="resume">
+    <h2>Resume</h2>
+    <p>Download my resume below to learn more about my background, education, and work experience.</p>
+    <a href="resume.pdf" class="btn" download>Download Resume</a>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:siyanda@example.com">siyanda@example.com</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/yourprofile" target="_blank">linkedin.com/in/yourprofile</a></p>
+    <p>GitHub: <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Siyanda Dhlamini. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
